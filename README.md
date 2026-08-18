@@ -1,9 +1,10 @@
+
+
 TNTGRPC is a tool for creating grpc C++ library for Tarantool application server. This example explains how to use GRPC generator for Tarantool application server.
 
 First, we need to build tntgrpc image.
 ```sh
 git clone https://github.com/jonywtf/tntgrpc.git
-cd ./tntgrpc
 ./build.sh
 
 cd ./example
